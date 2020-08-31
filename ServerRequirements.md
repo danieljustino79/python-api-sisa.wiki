@@ -1,6 +1,6 @@
 # Server Requirements
 
-This document describes the back-end technology and requirements used on the project CAPTO, version 1.0.
+This document describes the back-end technology and requirements used on the project SISA, version 1.0.
 
 ### Fundamentals
 * [HTTP Status on responses][fundamentals-01]
